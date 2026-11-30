@@ -21,7 +21,10 @@ Four ready-made workflows, each ending with a person approving the result:
 - **Testing found a real gap, now fixed.** Made-up numbers like "cut admin by 50%" slipped through at first; now 26 of 28 are caught
 - **Some things still need a person,** such as a real number used in the wrong claim, or promises like "the easiest portal"
 
-![The fixed checks now catch most invented numbers in AI copy](charts/01_what_the_checks_catch.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_what_the_checks_catch_dark.png">
+  <img alt="The fixed checks now catch most invented numbers in AI copy" src="charts/01_what_the_checks_catch.png">
+</picture>
 
 **How to read it:** each row is a kind of made-up claim planted in AI-written copy, and the bar is the share the checks now catch. The last row (superlatives and promises) still needs a person.
 

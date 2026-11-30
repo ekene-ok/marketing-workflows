@@ -33,5 +33,6 @@ b.hbar(ax, labels, pa, {0, 1, 2}, lambda v: f"{v:.0f}%", HL, xmax=100, sublabels
 b.titles(fig, "The fixed checks now catch most invented numbers in AI copy",
          "Share of planted claims flagged. Before the fix, the checks caught none of them")
 b.credit(fig, "Planted test cases in tools/eval_checks.py. Superlatives are left to the human reviewer")
+b.note_after(ax, "0%", "left to a person, by design")
 b.save(fig, OUT / "01_what_the_checks_catch.png")
 print("chart saved")
