@@ -23,3 +23,7 @@ A library of reusable marketing workflows for **Tallyroot**, a fictional practic
 
 ## How to run an agent
 Ask your assistant: "Run `agents/ad-variant-pipeline.md` on `inputs/brief_client_portal_tax_season.md`." It should follow the steps in order, run each named tool, and write outputs to `outputs/<date>-<name>/`.
+
+## Commit messages
+
+All commits and PR titles follow [Conventional Commits v1.0.0](https://www.conventionalcommits.org/en/v1.0.0/), for example `feat(scope): add a thing`. See CONTRIBUTING.md for the types and rules.
