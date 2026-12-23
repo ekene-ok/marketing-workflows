@@ -1,8 +1,8 @@
 # Marketing Workflows: Reusable AI Workflows for a B2B SaaS Marketing Team
 
-**In one line:** a shared set of AI writing workflows for a marketing team, with automatic checks that catch the mistakes AI makes before a person reviews the work.
+**In one line:** this is a shared set of AI writing workflows for a marketing team. It checks for the mistakes AI makes, so they're caught before a person reviews the work.
 
-Many teams use AI to draft ads, landing pages and messages, but the prompts live in personal notes and the output needs careful checking. This repo shows a better setup, using a fictional accounting software company, Tallyroot. The business knowledge is written once, each task is a reusable step, and simple code checks the rules every time.
+A lot of teams use AI to draft ads, landing pages and messages. But the prompts sit in someone's notes, and you still have to check everything carefully. This is a better way to set it up, using Tallyroot, a made-up accounting software company. You write down what the AI needs to know about the business once, every task becomes a step anyone can reuse, and simple code checks the rules every time.
 
 ## What it does
 
@@ -18,8 +18,8 @@ Four ready-made workflows, each ending with a person approving the result:
 ## What I found
 
 - **The checks caught all 112 rule breaks I planted** (too long, banned words, made-up numbers and more), with no false alarms
-- **Testing found a real gap, now fixed.** Made-up numbers like "cut admin by 50%" slipped through at first; now 26 of 28 are caught
-- **Some things still need a person,** such as a real number used in the wrong claim, or promises like "the easiest portal"
+- **Testing found a real gap, and it's fixed now.** Made-up numbers like "cut admin by 50%" got through at first. Now it catches 26 of 28
+- **Some things still need a person,** like a real number used in the wrong claim, or promises like "the easiest portal"
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="charts/01_what_the_checks_catch_dark.png">
@@ -30,7 +30,7 @@ Four ready-made workflows, each ending with a person approving the result:
 
 ## Why it matters
 
-A reviewer stops checking the mechanical rules and spends their time on what matters: whether each claim is true. For a team writing 40 ad variants a week, that's about 70 hours a year back.
+The person reviewing doesn't have to check the small rules anymore. They can spend their time on what matters: is each claim true? For a team writing 40 ad variants a week, that's about 70 hours a year back.
 
 <details>
 <summary><b>The full analysis: method, detail and how to run it</b> (for technical readers)</summary>
